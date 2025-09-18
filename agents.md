@@ -1,1 +1,8 @@
-Coding agents should use this file as a reference before making changes to the repository.
+- App Router project. Shared layout/components live under `components/`.
+- Prisma schema + migrations in `prisma/`. Run `pnpm prisma generate` after changes.
+- Tests live in `tests/`; Vitest uses `vitest.config.ts` aliasing `@/` to repo root.
+- Map experience is orchestrated in `components/home/home-shell.tsx` and `components/map/EventMap.tsx`.
+- Use `pnpm` for dependency management.
+- `EventSummary` includes an `isAttending` flag so client components can surface inline attend actions.
+- Profile editing lives in `components/profile/profile-form.tsx` and PATCH `/api/profile`.
+- PWA icons are generated at install time via `scripts/generate-icons.cjs` (uses pngjs); the actual PNG outputs are gitignored.
